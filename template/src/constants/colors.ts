@@ -1,0 +1,32 @@
+export const Colors = {
+  primary: {
+    50: "#eff6ff",
+    100: "#dbeafe",
+    200: "#bfdbfe",
+    300: "#93c5fd",
+    400: "#60a5fa",
+    500: "#3b82f6",
+    600: "#2563eb",
+    700: "#1d4ed8",
+    800: "#1e40af",
+    900: "#1e3a8a",
+  },
+  light: {
+    background: "#ffffff",
+    surface: "#f8fafc",
+    text: "#0f172a",
+    muted: "#64748b",
+    border: "#e2e8f0",
+  },
+  dark: {
+    background: "#0f172a",
+    surface: "#1e293b",
+    text: "#f8fafc",
+    muted: "#94a3b8",
+    border: "#334155",
+  },
+  success: "#22c55e",
+  warning: "#f59e0b",
+  error: "#ef4444",
+  info: "#3b82f6",
+} as const;
