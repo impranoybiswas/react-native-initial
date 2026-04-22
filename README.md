@@ -1,4 +1,4 @@
-# create-rn-pranoy 🚀
+# react-native-initial 🚀
 
 Custom React Native CLI — Expo + NativeWind + TypeScript + Zustand boilerplate with `src/app` folder structure.
 
@@ -7,13 +7,13 @@ Custom React Native CLI — Expo + NativeWind + TypeScript + Zustand boilerplate
 ## Usage
 
 ```bash
-npx create-rn-pranoy my-app
+npx react-native-initial my-app
 ```
 
 Or with a prompt (no args):
 
 ```bash
-npx create-rn-pranoy
+npx react-native-initial
 ```
 
 ---
@@ -52,16 +52,16 @@ my-app/
 
 ## Stack
 
-| Package | Purpose |
-|---|---|
-| `expo ~52` | Core SDK |
-| `expo-router ~4` | File-based routing |
-| `nativewind ^4` | Tailwind CSS for RN |
-| `zustand ^5` | State management |
-| `axios ^1.7` | HTTP client |
-| `lucide-react-native` | Icons |
-| `react-native-svg` | SVG (required by lucide) |
-| `@react-native-async-storage/async-storage` | Persistent storage |
+| Package                                     | Purpose                  |
+| ------------------------------------------- | ------------------------ |
+| `expo ~52`                                  | Core SDK                 |
+| `expo-router ~4`                            | File-based routing       |
+| `nativewind ^4`                             | Tailwind CSS for RN      |
+| `zustand ^5`                                | State management         |
+| `axios ^1.7`                                | HTTP client              |
+| `lucide-react-native`                       | Icons                    |
+| `react-native-svg`                          | SVG (required by lucide) |
+| `@react-native-async-storage/async-storage` | Persistent storage       |
 
 ---
 
@@ -78,7 +78,7 @@ npx expo start
 ## Use from GitHub (without npm publish)
 
 ```bash
-npx github:YOUR_GITHUB_USERNAME/create-rn-pranoy my-app
+npx github:YOUR_GITHUB_USERNAME/react-native-initial my-app
 ```
 
 ---
@@ -93,5 +93,5 @@ npm publish
 Then anyone can use:
 
 ```bash
-npx create-rn-pranoy my-app
+npx react-native-initial my-app
 ```

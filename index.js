@@ -34,7 +34,9 @@ function error(msg) {
 function banner() {
   console.log();
   console.log(chalk.bold.blueBright("  ╔══════════════════════════════════╗"));
-  console.log(chalk.bold.blueBright("  ║   create-rn-pranoy  🚀           ║"));
+  console.log(
+    chalk.bold.blueBright("  ║   react-native-initial  🚀           ║"),
+  );
   console.log(chalk.bold.blueBright("  ║   Expo + NativeWind + TypeScript  ║"));
   console.log(chalk.bold.blueBright("  ╚══════════════════════════════════╝"));
   console.log();
@@ -59,7 +61,10 @@ function replacePlaceholders(dir, appName) {
         content = content
           .replace(/rn-starter/g, slug)
           .replace(/RN Starter/g, appName)
-          .replace(/com\.yourname\.rnstarter/g, `com.yourname.${slug.replace(/-/g, "")}`)
+          .replace(
+            /com\.yourname\.rnstarter/g,
+            `com.yourname.${slug.replace(/-/g, "")}`,
+          )
           .replace(/rnstarter/g, slug.replace(/-/g, ""));
 
         if (content !== original) {
@@ -79,7 +84,7 @@ async function copyTemplate(targetDir) {
 
   if (!fs.existsSync(templateDir)) {
     throw new Error(
-      "Template folder not found. Make sure the CLI is installed correctly."
+      "Template folder not found. Make sure the CLI is installed correctly.",
     );
   }
 
@@ -102,8 +107,7 @@ function installDeps(targetDir) {
     pm = "yarn";
   } catch {}
 
-  const installCmd =
-    pm === "yarn" ? "yarn" : "npm install --legacy-peer-deps";
+  const installCmd = pm === "yarn" ? "yarn" : "npm install --legacy-peer-deps";
 
   execSync(installCmd, {
     cwd: targetDir,
@@ -217,7 +221,7 @@ async function main() {
   console.log(chalk.cyan("  npx expo start"));
   console.log();
   console.log(
-    chalk.dim("  Tip: Open src/app/(tabs)/index.tsx to start building!")
+    chalk.dim("  Tip: Open src/app/(tabs)/index.tsx to start building!"),
   );
   console.log();
 }

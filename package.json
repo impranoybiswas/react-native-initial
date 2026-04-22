@@ -1,15 +1,21 @@
 {
-  "name": "create-rn-pranoy",
+  "name": "react-native-initial",
   "version": "1.0.0",
   "description": "Custom React Native + Expo + NativeWind + TypeScript starter CLI",
   "main": "index.js",
   "bin": {
-    "create-rn-pranoy": "./index.js"
+    "react-native-initial": "./index.js"
   },
   "scripts": {
     "test": "node index.js test-app"
   },
-  "keywords": ["react-native", "expo", "nativewind", "starter", "boilerplate"],
+  "keywords": [
+    "react-native",
+    "expo",
+    "nativewind",
+    "starter",
+    "boilerplate"
+  ],
   "author": "Pranoy",
   "license": "MIT",
   "dependencies": {
